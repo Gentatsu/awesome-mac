@@ -1,0 +1,14 @@
+README.md
+  h_1daf89ea8a8a75 2056
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "a422209ca55fbef3a6c1df502d320e678c8f993e",
+  "prompts": {},
+  "humans": {
+    "h_1daf89ea8a8a75": {
+      "author": "Naval Bhandari <navs92@hotmail.com>"
+    }
+  }
+}
